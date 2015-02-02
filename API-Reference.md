@@ -1,3 +1,5 @@
+[Home](/) > API Reference
+***
 ## Mobile
 #### Auth
 * [mobile/index](/mobile-index) - authenticate user
