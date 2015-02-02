@@ -1,4 +1,4 @@
-[Home](/) > [API Reference] (...) > Mobile API Reference
+[Home](https://github.com/yuriyua/wiki/wiki) > [API Reference](https://github.com/yuriyua/wiki/wiki/API-Reference) > Mobile API Reference
 ***
 ## Auth
 ### mobile/index
