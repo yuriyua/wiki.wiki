@@ -1,1 +1,1 @@
-[API Reference](https://github.com/yuriyua/wiki/wiki/API-Reference)
+[API Reference](https://github.com/yuriyua/wiki/wiki/API-Reference) | Setup Guide
