@@ -1,7 +1,7 @@
 [Home](/) > [API Reference] (...) > Mobile API Reference
 ***
-#### Auth
-##### mobile/index
+## Auth
+### mobile/index
 
 authenticate user
 
@@ -11,8 +11,10 @@ authenticate user
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
-#### Friends
-* [mobile/myfriendlist](/mobile-myfriendlist) - friends list
+## Friends
+### mobile/myfriendlist
+
+friends list
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
