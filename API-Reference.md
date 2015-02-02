@@ -1,8 +1,8 @@
-[Home](/) > API Reference
+[Home](https://github.com/yuriyua/wiki/wiki) > API Reference
 ***
-## Mobile
-#### Auth
-* [mobile/index](/mobile-index) - authenticate user
+## [Mobile](https://github.com/yuriyua/wiki/wiki/Mobile-Api-Reference)
+#### [Auth](https://github.com/yuriyua/wiki/wiki/Mobile-Api-Reference#auth)
+* [mobile/index](https://github.com/yuriyua/wiki/wiki/Mobile-Api-Reference#mobileindex) - authenticate user
 
-#### Friends
-* [mobile/myfriendlist](/mobile-myfriendlist) - friends list
+#### [Friends](https://github.com/yuriyua/wiki/wiki/Mobile-Api-Reference#friends)
+* [mobile/myfriendlist](https://github.com/yuriyua/wiki/wiki/Mobile-Api-Reference#mobilemyfriendlist) - friends list
